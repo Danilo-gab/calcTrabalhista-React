@@ -6,3 +6,4 @@ Sistema desenvolvido em ASP.NET com React para calculos trabalhistas.
 - React
 - ASP.NET
 - SQL Server
+Alteracao do Dev 1
